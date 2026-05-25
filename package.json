@@ -1,0 +1,15 @@
+{
+  "name": "restro-app",
+  "version": "1.0.0",
+  "description": "Restro - Restaurant Management System",
+  "scripts": {
+    "dev": "concurrently --names \"SERVER,CLIENT,N8N\" --prefix-colors \"cyan,green,yellow\" \"npm run dev --prefix server\" \"npm run dev --prefix ../client\" \"npx n8n start\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix ../client",
+    "dev:n8n": "npx n8n start",
+    "start": "concurrently --names \"SERVER,CLIENT,N8N\" --prefix-colors \"cyan,green,yellow\" \"npm run start --prefix server\" \"npm run start --prefix ../client\" \"npx n8n start\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

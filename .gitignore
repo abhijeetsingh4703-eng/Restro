@@ -1,0 +1,9 @@
+node_modules/
+client/.next/
+client/node_modules/
+server/node_modules/
+server/data/db/
+analyser/__pycache__/
+*.log
+.env
+client.zip
