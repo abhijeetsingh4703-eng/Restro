@@ -67,7 +67,10 @@ Restro is an advanced, AI-powered POS and Restaurant Management SaaS. Built to s
 
 ## 📸 Screenshots
 
-*(Upload your screenshots to GitHub and drag them here!)*
+<img width="1919" height="927" alt="Screenshot 2026-05-25 185629" src="https://github.com/user-attachments/assets/beb41b81-ffdd-40bd-8f66-0e5303ca0bbb" />
+<img width="1919" height="927" alt="Screenshot 2026-05-25 185458" src="https://github.com/user-attachments/assets/233244e7-fe1c-49c6-848c-5fbfcd8ee854" />
+<img width="1919" height="928" alt="Screenshot 2026-05-25 185445" src="https://github.com/user-attachments/assets/ee74d68d-69ba-45a0-9677-edd4b341ae1e" />
+<img width="1919" height="925" alt="Screenshot 2026-05-25 185432" src="https://github.com/user-attachments/assets/d5d4b42c-d46d-4f8a-8bef-46e649d9a2a7" />
+<img width="1919" height="928" alt="Screenshot 2026-05-25 185417" src="https://github.com/user-attachments/assets/3ae11352-41ff-4817-b867-17e4fb6fab80" />
 
----
-*Built with ❤️ for modern restaurant management.*
+
